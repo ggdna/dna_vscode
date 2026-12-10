@@ -15,7 +15,7 @@
       "ecosystem": null,
       "resolvedVersion": null,
       "via": null,
-      "hash": "0x46884c4501b1446f"
+      "hash": "0xa6a5257867252d1f"
     }
   ],
   "claude": {
@@ -42,7 +42,7 @@
     },
     {
       "path": ".pubignore",
-      "hash": "0x0beb06fb042be82c"
+      "hash": "0xc68ec65160dd3138"
     },
     {
       "path": ".vscode/extensions.json",
